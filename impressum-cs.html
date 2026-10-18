@@ -1,0 +1,130 @@
+<!doctype html><html lang="cs"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Info – Počasí Bavorský les / Šumava</title>
+<style>
+:root{color-scheme:dark;--bg:#000;--card:#10151b;--tx:#e8edf3;--mu:#97a3b2;--ln:#26303b;--ak:#64b5f6}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx)}
+main{max-width:860px;margin:0 auto;padding:14px 14px 40px}h1{font-size:1.4rem;margin:.3em 0 .6em}h2{font-size:1.05rem;margin:0 0 .5em;color:var(--ak)}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin:2px 0 12px}
+nav a{color:#cfd8e3;background:#1b2530;border:1px solid #33465a;border-radius:8px;font:600 15px/1 system-ui,sans-serif;text-decoration:none;padding:9px 18px}
+nav a:hover{background:#26384a}nav a.ak{background:#2f5d94;border-color:#4f86c6;color:#fff}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 16px;margin-bottom:12px}
+.card.rot{border-color:#c62828;background:#2a0f0f}.card.rot h2{color:#ff6b6b}.card.warn{border-color:#a8691f;background:#1a130b}.card.warn h2{color:#ffb74d}.card p{margin:.35em 0}ul{margin:.3em 0;padding-left:1.2em}a{color:var(--ak)}.mu{color:var(--mu);font-size:.9rem}
+.fl{padding-left:6px!important;padding-right:6px!important}.fl svg{display:block;width:15px;height:10px;border-radius:1px;outline:1px solid rgba(255,255,255,.25)}.fl:not(:hover){opacity:.85}</style></head><body><main>
+<nav><a href="index-cs.html">Počasí</a><a href="karte-cs.html">Mapa</a><a href="tabelle-cs.html">Tabulka</a><a class="ak" href="impressum-cs.html">INFO</a><a class="fl" href="impressum-en.html" title="English" hreflang="en"><svg viewBox="0 0 6 4" aria-hidden="true"><rect width="6" height="2" fill="#ffffff"/><rect y="2" width="6" height="2" fill="#d7141a"/><path d="M0,0 L3,2 L0,4 Z" fill="#11457e"/></svg></a></nav>
+<h1>Tiráž a informace o stanici</h1>
+
+<div class="card"><h2>Co je DF0ZW?</h2>
+<p>DF0ZW je radioamatérská stanice v Bavorském lese (JN69OA), která pracuje jako uzel AllStarLink (node 56214) a přes EchoLink (node 540952)
+na kmitočtu <b>145,450 MHz simplex</b>.</p>
+<p>Cílem je sloužit jako <b>výstražná meteorologická stanice</b> podle amerického vzoru SKYWARN a informovat o situaci počasí v bavorsko-české pohraniční oblasti
+(a v oblastech před ní). Stanice automaticky vysílá počasí pro Bavorský les a Šumavu:</p>
+<ul>
+<li>v pevně stanovených časech předpověď počasí s aktuálními hodnotami,</li>
+<li>nejchladnější, resp. nejteplejší místa regionu v aktuálním okamžiku („Nyní“),</li>
+<li>nejextrémnější teplotu naměřenou za posledních 24 hodin,</li>
+<li>odhad vývoje počasí na příští tři dny,</li>
+<li>jakmile existuje výstraha, úřední výstrahy Německé meteorologické služby a/nebo českého ČHMÚ,</li>
+<li>a když řeky dosáhnou vysokých vodních stavů, povodňová hlášení pro vodočty regionu (viz níže).</li>
+</ul>
+<p>Hlášení se vytvářejí automaticky a vysílají se syntetickým hlasem rádiem (145,450 MHz) a přes samotný uzel (AllStarLink / EchoLink).
+Jsou mluvena německy. Tato webová stránka je obrazem těchto dat a nabízí naposledy odvysílaná hlášení k poslechu.</p>
+</div>
+
+<div class="card rot"><h2>DŮLEŽITÉ: Místní spojení mají přednost</h2>
+<p>Je-li kmitočet 145,450 MHz obsazen místním hovorem nebo přes EchoLink / AllStarLink, hlášení se do něj nevysílá,
+ale následuje <b>až po</b> probíhajícím spojení.</p></div>
+
+<div class="card warn"><h2>⚠ Výstrahy před počasím – co znamenají</h2>
+<p>Pokud pro některou z níže uvedených oblastí platí výstraha Německé meteorologické služby nebo českého ČHMÚ, je
+<b>okamžitě a bez pevného času</b> vysílána v okruhu <b>cca 100 km</b> jako výstražné hlášení. Obsah určují a popisují výhradně meteorologické služby;
+DF0ZW nemá na stupně výstrah ani na obsah žádný vliv.</p>
+<p><b>Hlasem (rádiem a přes uzel) se hlásí pouze výstrahy stupně 3 (výstraha před nebezpečným počasím) a stupně 4 (výstraha před extrémním počasím).</b>
+Na této webové stránce se naproti tomu zobrazují <b>všechny výstrahy všech stupňů</b>.</p>
+<p>Vysílání uvádí stupeň výstrahy, druh nebezpečí (například bouře, silný déšť, bouřka), dotčené oblasti a časové období.
+Dokud výstraha platí, hlášení se v intervalech opakuje.</p>
+<ul>
+<li><b>Stupeň 1 – Výstraha před počasím:</b> pozor, možná omezení (pouze na webové stránce)</li>
+<li><b>Stupeň 2 – Výrazná výstraha před počasím:</b> výrazné počasí, je třeba počítat s omezeními a nebezpečím (pouze na webové stránce)</li>
+<li><b>Stupeň 3 – Výstraha před nebezpečným počasím:</b> nebezpečné počasí, značné ohrožení osob a majetku</li>
+<li><b>Stupeň 4 – Výstraha před extrémním počasím:</b> extrémně nebezpečné počasí; hlášení navíc začíná zvukem sirény</li>
+</ul>
+<p>Oblasti výstrah: Landkreis Cham; Landkreis Regen; Landkreis Freyung-Grafenau; Landkreis Passau; Landkreis Deggendorf; Landkreis Straubing-Bogen; Landkreis Dingolfing-Landau; Stadt Passau; Stadt Straubing; Okresy v Česku: Domažlice (Taus), Klatovy (Klattau), Prachatice (Prachatitz).</p>
+<p>Stejné výstrahy pro různé oblasti se slučují do jedné společné výstrahy. Různá období nebo obsah vytvářejí samostatné hlášení.</p>
+<p class="mu">Hlášení doplňuje oficiální cesty varování (výstražné aplikace, rozhlas, dwd.de), ale nenahrazuje je.</p></div>
+
+<div class="card warn"><h2>🌊 Povodně – hlášení vodočtů</h2>
+<p>Kromě výstrah před počasím se průběžně vyhodnocují vodní stavy vodočtů v Bavorsku (Bavorská povodňová informační služba, hlásné úrovně 1–4) a v Česku
+(ČHMÚ, povodňové stupně 1–3) v okolí stanice.</p>
+<p><b>Hlasem</b> se povodňové hlášení vysílá, jakmile vodočet dosáhne <b>hlásné úrovně 3 (Bavorsko) resp. povodňového stupně 3 (Česko)</b>.
+Hlášení uvádí řeku, vodočet, dosažený stupeň, vodní stav v centimetrech a zda stoupá nebo klesá. Několik vodočtů na jedné řece se slučuje do jednoho hlášení.
+Dokud je vodočet nad prahem, hlášení se opakuje jako výstraha před počasím; klesne-li zpět pod něj, následuje <b>odvolání</b>.</p>
+<p><b>Na webové stránce</b> (tabulka a mapa) se naproti tomu zobrazují všechny vodočty od prvního stupně.</p>
+<p class="mu">Hodnoty vodočtů jsou automaticky vyhodnocená data vodohospodářských správ a nejde o úřední povodňové hlášení. Rozhodující jsou hnd.bayern.de a chmi.cz.</p></div>
+
+<div class="card"><h2>Mapa</h2>
+<p>Stránka „Mapa“ zobrazuje měřicí stanice regionu na mapě. Kliknutí (nebo najetí) na značku zobrazí název a hodnoty.</p>
+<ul>
+<li><b>Teplota:</b> přepínač <b>Aktuálně</b> (poslední měření) a <b>24 h</b> (nejchladnější, resp. v létě nejteplejší hodnoty za posledních 24 hodin). Barva značky ukazuje teplotu, tři nejextrémnější hodnoty mají silné ohraničení.</li>
+<li><b>Druh mapy:</b> Standardní, Terén (OpenTopoMap) nebo Satelit.</li>
+<li><b>Turistické trasy:</b> zobrazí značené turistické trasy.</li>
+<li><b>Vodočty a nádrže:</b> vodní stavy vodočtů (zelená = nízký, žlutá/oranžová/červená/fialová = hlásná úroveň resp. povodňový stupeň 1 a vyšší) a hladina nádrží (pitná nádrž Frauenau, Lipno, Nýrsko).</li>
+<li><b>Výška sněhu</b> a <b>Nový sníh:</b> hlášené výšky sněhu na stanicích a odhadovaný nový sníh za posledních 24 hodin.</li>
+</ul>
+<p class="mu">Vždy je aktivní jen jeden pohled (Aktuálně, 24 h, Vodočty a nádrže, Výška sněhu nebo Nový sníh); při otevření se zobrazí aktuální teplota. Pouze druh mapy a turistické trasy lze přidat. Mapa načítá dlaždice z internetu, a proto potřebuje připojení.</p></div>
+
+<div class="card"><h2>Předpověď počasí</h2>
+<p>Předpověď počasí se vysílá denně v těchto časech (místní čas): <b>06:30, 09:00 a 18:00</b>.</p>
+<p><b>Poslech hlášení v prohlížeči:</b> Na stránce „Tabulka“ je vedle tlačítek „Poslední předpověď“ a „Poslední výstraha“ (kliknutím se přehrají) malý přepínač <b>Zvuk</b>.
+Je-li <b>ZAPNUTO</b>, stránka automaticky přehraje každou novou <b>výstrahu</b>, jakmile se na stránce objeví – tedy s několikaminutovým zpožděním oproti rádiu (na internetu až asi 15 minut).
+Předpověď počasí se automaticky nepřehrává (začíná denní dobou a při časovém posunu už neodpovídá); lze ji však poslechnout tlačítkem „Poslední předpověď“. Přehrávají se jen výstrahy, které přibyly po zapnutí a jsou nejvýše hodinu staré; výstrahy se přehrají znovu při každém opakování.
+Přepínač si pamatuje své nastavení v prohlížeči (pro každé zařízení). Je určen pro tablet, počítač a monitor a na mobilu se nezobrazuje.</p>
+<p class="mu">Poznámka: prohlížeče povolují zvuk až po kliknutí na stránce. Po restartu zařízení nebo při zablokovaném zvuku se zobrazí „Zvuk: klepněte prosím“ – stačí jednou klepnout na stránku.
+Stránka musí zůstat otevřená a zařízení nesmí přejít do úsporného režimu. Hlasitost se nastavuje na zařízení.</p>
+<p class="mu">Další podrobnosti o stanici najdete na <a href="https://www.qrz.com/db/DF0ZW" target="_blank" rel="noopener">qrz.com/db/DF0ZW</a>.</p></div>
+
+<div class="card"><h2>Provozovatel a tvůrce</h2>
+<p><b>Krottenthaler Stefan (DJ1RKS)</b><br>Provoz a vývoj stanice a této webové stránky.</p>
+<p>Zprávy o příjmu nebo připomínky jsou vítány!<br>
+Kontakt: <a href="mailto:mastkro@yahoo.de">mastkro@yahoo.de</a><br>
+Další údaje v radioamatérské databázi: <a href="https://www.qrz.com/db/DJ1RKS" target="_blank" rel="noopener">qrz.com/db/DJ1RKS</a></p>
+<p class="mu">Jde o soukromý nekomerční radioamatérský projekt bez reklamy.</p></div>
+
+<div class="card"><h2>Vlastní meteostanice Innenried</h2>
+<p>Kromě úředních dat provozuji vlastní meteostanici, která je součástí DF0ZW:
+<a href="https://df0zw.github.io/wetterstation-innenried/" target="_blank" rel="noopener">Meteostanice Innenried</a></p></div>
+
+<div class="card"><h2>Zdroje dat</h2>
+<ul>
+<li>Německá meteorologická služba (DWD): výstrahy před počasím, předpověď (MOSMIX) a naměřené hodnoty stanic, Open Data –
+<a href="https://www.dwd.de" target="_blank" rel="noopener">dwd.de</a></li>
+<li>Bright Sky: programové rozhraní pro data DWD – <a href="https://brightsky.dev" target="_blank" rel="noopener">brightsky.dev</a></li>
+<li>Český hydrometeorologický ústav (ČHMÚ): naměřené hodnoty českých stanic a stavy vodočtů (povodňové stupně) – <a href="https://www.chmi.cz" target="_blank" rel="noopener">chmi.cz</a></li>
+<li>Stavy vodočtů, hlásné úrovně a hladina pitné nádrže Frauenau: Bavorská povodňová informační služba (Bavorský zemský úřad pro životní prostředí) – <a href="https://www.hnd.bayern.de" target="_blank" rel="noopener">hnd.bayern.de</a></li>
+<li>Hladina nádrží Lipno (Lipno I) a Nýrsko – zdroj: Povodí Vltavy, veřejné webové stránky: <a href="https://www.pvl.cz/portal/Nadrze/pc/Mereni.aspx?id=VLL1&amp;oid=1" target="_blank" rel="noopener">pvl.cz</a></li>
+<li>Vlastní meteostanice Innenried (viz výše)</li>
+<li>Meteorologická měřicí síť východního Bavorska (Martin Bohmann): teploty soukromých meteostanic v Bavorském lese, použito s laskavým svolením provozovatele –
+<a href="https://www.wetter-eggerszell.de" target="_blank" rel="noopener">wetter-eggerszell.de</a></li>
+<li>Mapa: mapová data © přispěvatelé <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>;
+terén: <a href="https://opentopomap.org" target="_blank" rel="noopener">OpenTopoMap</a> (CC-BY-SA); satelit: Esri, Maxar, Earthstar Geographics;
+turistické trasy: <a href="https://hiking.waymarkedtrails.org" target="_blank" rel="noopener">Waymarked Trails</a> (CC-BY-SA); zobrazení pomocí Leaflet</li>
+</ul></div>
+
+<div class="card"><h2>Upozornění</h2>
+<p><b>Nejde o úřední výstrahu.</b> Všechny údaje se vytvářejí automaticky a mohou obsahovat chyby nebo zpoždění; neposkytuje se žádná záruka.
+Rozhodující jsou úřední výstrahy a předpovědi Německé meteorologické služby na <a href="https://www.dwd.de" target="_blank" rel="noopener">dwd.de</a>
+a Českého hydrometeorologického ústavu (ČHMÚ) na <a href="https://www.chmi.cz" target="_blank" rel="noopener">chmi.cz</a>.</p>
+<p>„Nyní“ znamená: poslední hlášená hodnota stanice (čas je okamžik měření). Výšky sněhu jsou hlášené hodnoty stanic (DWD, ČHMÚ); nový sníh je odhad ze srážek při teplotách do 0,5 °C.
+Stanice mohou dočasně nedodávat žádné hodnoty.</p>
+<p>„24 h“ znamená: nejextrémnější teplota naměřená za posledních 24 hodin.</p>
+<p>Místa v Česku se v hlášení překládají do němčiny; na webové stránce jsou uvedena v originále (s německým názvem v závorce).
+Je to z technických důvodů, protože použitá hlasová syntéza neumí česky. Volné texty meteorologických služeb (například popis výstrahy nebo text předpovědi) se zobrazují v původním německém znění.</p>
+<p>Anglická a česká verze této webové stránky byla přeložena automaticky a nebyla zkontrolována; v případě pochybností platí německá verze.</p></div>
+
+<div class="card"><h2>Ochrana osobních údajů</h2>
+<p>Tato stránka nenastavuje cookies, nepoužívá statistické ani reklamní služby a provozovatel neukládá žádné údaje o návštěvnících.
+Při otevření stránky váš prohlížeč z technických důvodů odesílá svou IP adresu hostingové službě (GitHub Pages). Stránka s mapou navíc načítá
+dlaždice map a programové knihovny od třetích stran (OpenStreetMap, OpenTopoMap, Esri, Waymarked Trails, cdnjs); také přitom se vaše IP adresa přenáší těmto službám.</p></div>
+
+<p style="text-align:center;margin:18px 0 0">Mnoho radosti se stanicí přeje DJ1RKS / Stefan</p>
+</main></body></html>
